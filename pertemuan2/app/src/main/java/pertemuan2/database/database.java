@@ -4,7 +4,7 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
-public class database {
+public class Database {
     public static final String DATABASE = "prak_pbo_modul2";
     public static final String PORT = "5432";
     public static final String HOST = "localhost";
@@ -26,7 +26,7 @@ public class database {
     }
 
     public static void main(String[] args) {
-        try (Connection conn = database.connect()) {
+        try (Connection conn = Database.connect()) {
             if (conn != null) {
                 System.out.println("✅ Connection successful using Database.connect()!");
             } else {

@@ -7,7 +7,7 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import pertemuan2.database.database;
+import pertemuan2.database.Database;
 import pertemuan2.models.Jurusan;
 
 public class JurusanRepository {
