@@ -59,5 +59,6 @@ public class KaryawanRepository {
         }
         return gaji;
     }
+    
 
 }
